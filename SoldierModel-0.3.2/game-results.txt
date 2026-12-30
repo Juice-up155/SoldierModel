@@ -1,0 +1,17 @@
+Roster checks passed
+Creeper addition blocked, disk load allowed
+Local schema 1 migrated. Members 0
+Populated 0.2.1 migrated
+Formation LINE squared error 0.01498478053575461
+Formation COLUMN squared error 0.03664480186102373
+Formation BOX squared error 0.0038361479525042402
+Formation WEDGE squared error 0.0028757208357199984
+Formation LOOSE squared error 0.17392962171695148
+Formation RING squared error 0.008330781456969786
+Ride maximum 12.66786626726389 returned true health 5.299998 horse (0.5164023656398058, 0.0, 0.47264102660119534)
+Recruit, repeat and remount checks passed
+Volley counts {24=3, 15=3} health 3.2719994 2.2879992
+Empty sector volley counts {24=3, 15=3}
+[15:23:30] [Server thread/INFO] [minecraft/GameTestServer]: ========= 2 GAME TESTS COMPLETE IN 2.282 s ======================
+[15:23:30] [Server thread/INFO] [minecraft/GameTestServer]: All 2 required tests passed :)
+BUILD SUCCESSFUL in 15s

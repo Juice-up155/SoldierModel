@@ -1,0 +1,10 @@
+基于 NeoForged 官方 MDK 工程结构，模板许可见 TEMPLATE_LICENSE.txt。
+https://github.com/NeoForgeMDKs/MDK-1.21.11-ModDevGradle
+Gradle Wrapper 9.2.1 使用 Apache License 2.0，https://gradle.org/releases/
+NeoForge 21.11.48 及 Minecraft Java Edition 1.21.11 由用户的游戏环境提供，不随模组分发。
+API 参考 https://docs.neoforged.net/docs/1.21.11/entities/ 及对应版本开发源码。
+Guard Villagers 公开玩法参考 https://www.curseforge.com/minecraft/mc-mods/guard-villagers
+该项目许可页面标注 Custom License，未复制其代码或资源。
+四款士兵皮肤由用户提供，分别来自普通士兵.png、兵长.png、军师.png、乱军.png，按原文件打包。模型、方块纹理、声音与远程 AI 由游戏运行时提供。
+
+
