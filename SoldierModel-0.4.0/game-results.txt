@@ -1,0 +1,30 @@
+Five guard and five captain limits, death cleanup and offline guards passed
+Roster checks passed
+Creeper addition blocked, disk load allowed
+Local schema 1 migrated. Members 0
+Populated 0.2.1 migrated
+Individual orders, restore, adviser controls and save checks passed
+Rations checks passed: teams 7+7 and 10, mixed food 17+16, full bag conservation
+Formation LINE squared error 0.01009062567074969
+Formation COLUMN squared error 0.0023098243957852885
+Formation BOX squared error 0.004409282458306636
+Formation WEDGE squared error 0.0074958474926997325
+Formation LOOSE squared error 0.04907301756910648
+Formation RING squared error 0.007433125690608507
+Ride maximum 12.667866260744631 returned true health 5.299998 horse (0.51640235632658, 0.0, 0.47264103032648563)
+Recruit, repeat and remount checks passed
+Volley counts {17=3, 26=3} health 0.31999922 0.31999922
+Empty sector volley counts {17=3, 26=3}
+Six round volley counts {17=6, 26=6}
+Nine round volley counts {17=9, 26=9}
+Independent archer held, adviser stayed at guard point then followed
+Commission, command hierarchy, guard, both bases and six mixed formations passed
+Wheat, saddle, daily report, four recipes, depot transfer, swap and roundtrip passed
+Reinforcements, priority, payment and guard offline checks passed
+Shield raised east, blocked, struck back, raised after kill and toggled off
+Follow gating and physical arrow through friendly front rank and horse passed
+Two horses caught up after squad dismount, captain without wheat and soldier consumed one
+March positions (11.870615978725255, 0.0, -1.9751839693635702) bow (8.036532147787511, 0.0, -1.9995472114533186) horse (6.294430987909436, 0.0, -1.4668000750243664) goal (6.0, 0.0, -2.0)
+[20:04:54] [Server thread/INFO] [minecraft/GameTestServer]: ========= 2 GAME TESTS COMPLETE IN 2.780 s ======================
+[20:04:54] [Server thread/INFO] [minecraft/GameTestServer]: All 2 required tests passed :)
+BUILD SUCCESSFUL in 16s
