@@ -5,15 +5,15 @@ Local schema 1 migrated. Members 0
 Populated 0.2.1 migrated
 Individual orders, restore, adviser controls and save checks passed
 Rations checks passed: teams 7+7 and 10, mixed food 17+16, full bag conservation
-Formation LINE squared error 0.01650867965334725
-Formation COLUMN squared error 0.005069778561140582
-Formation BOX squared error 0.005607308432891395
-Formation WEDGE squared error 0.0048760102508318
-Formation LOOSE squared error 0.06826487032715574
-Formation RING squared error 0.00851335480601537
-Ride maximum 12.66786626726389 returned true health 5.299998 horse (0.5164023656398058, 0.0, 0.47264103032648563)
+Formation LINE squared error 0.01650867999963436
+Formation COLUMN squared error 0.005069779302137924
+Formation BOX squared error 0.005607307645656765
+Formation WEDGE squared error 0.0048760096018791565
+Formation LOOSE squared error 0.06826486996510912
+Formation RING squared error 0.008513353853365505
+Ride maximum 12.667866261908785 returned true health 5.299998 horse (0.5164023579563946, 0.0, 0.47264103032648563)
 Recruit, repeat and remount checks passed
-Volley counts {18=3, 27=3} health 0.0 0.0
+Volley counts {18=3, 27=3} health 1.3039994 0.0
 Empty sector volley counts {18=3, 27=3}
 Six round volley counts {18=6, 27=6}
 Nine round volley counts {18=9, 27=9}
@@ -23,6 +23,9 @@ New checks: captain page, slot 54 persisted, 27 legacy stacks retained
 New checks: general and captain succession, both flags and orders, empty squad fallback
 New checks: pickup whitelist, high quality first, food and wheat handoff, full pack, 192 items dropped
 New checks: full provision pack, preserved last saddle, no drop pickup loop
+New checks: 17 emeralds straight to captain, partial 3 + 6 transfer, no duplication
+New checks: squad axe, helmet and shield swap, full pack, wear retained, equal tiers and other squad protected
+New checks: horse armor upgrade and recovery after dismount
 New checks: eight soldiers, concentric rings at 3 and 6 blocks, bearing 137
 New checks: general at center, two captains at 2, cavalry 4, archers 6, infantry 8
 Commission, command hierarchy, guard, both bases and six mixed formations passed
@@ -33,9 +36,10 @@ New checks: arrow excludes friends only, foreign soldier and husk remain hittabl
 Bow passed two friendly soldiers and mounted horse
 Crossbow passed two friendly soldiers and mounted horse
 Two horses caught up after squad dismount, captain without wheat and soldier consumed one
-March positions (11.870615981519222, 0.0, -1.9751839693635702) bow (8.046997563913465, 0.0, -1.9997427705675364) horse (6.293504575267434, 0.0, -1.4665190409868956) goal (6.0, 0.0, -2.0)
-Ring actual radii 6.148737907409668 3.871903419494629 1.5350805521011353
+March positions (11.870615975465626, 0.0, -1.9751839693635702) bow (8.047570171067491, 0.0, -1.9997228030115366) horse (6.294389608781785, 0.0, -1.4667948596179485) goal (6.0, 0.0, -2.0)
+Ring actual radii 6.148854732513428 3.8722851276397705 1.5355132818222046
 New checks: live mixed ring and scheduled equipment pickup
-[11:27:53] [Server thread/INFO] [minecraft/GameTestServer]: ========= 2 GAME TESTS COMPLETE IN 2.974 s ======================
-[11:27:53] [Server thread/INFO] [minecraft/GameTestServer]: All 2 required tests passed :)
-BUILD SUCCESSFUL in 16s
+New checks: live server ticks, 12 emeralds to captain and archer spare axe to infantry
+[11:47:54] [Server thread/INFO] [minecraft/GameTestServer]: ========= 2 GAME TESTS COMPLETE IN 9.002 s ======================
+[11:47:54] [Server thread/INFO] [minecraft/GameTestServer]: All 2 required tests passed :)
+BUILD SUCCESSFUL in 26s
