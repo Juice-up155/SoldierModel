@@ -1,0 +1,41 @@
+Five guard and five captain limits, death cleanup and offline guards passed
+Roster checks passed
+Creeper addition blocked, disk load allowed
+Local schema 1 migrated. Members 0
+Populated 0.2.1 migrated
+Individual orders, restore, adviser controls and save checks passed
+Rations checks passed: teams 7+7 and 10, mixed food 17+16, full bag conservation
+Formation LINE squared error 0.01650867965334725
+Formation COLUMN squared error 0.005069778561140582
+Formation BOX squared error 0.005607308432891395
+Formation WEDGE squared error 0.0048760102508318
+Formation LOOSE squared error 0.06826487032715574
+Formation RING squared error 0.00851335480601537
+Ride maximum 12.66786626726389 returned true health 5.299998 horse (0.5164023656398058, 0.0, 0.47264103032648563)
+Recruit, repeat and remount checks passed
+Volley counts {18=3, 27=3} health 0.0 0.0
+Empty sector volley counts {18=3, 27=3}
+Six round volley counts {18=6, 27=6}
+Nine round volley counts {18=9, 27=9}
+Independent archer held, adviser stayed at guard point then followed
+New checks: all 49 melee comparisons, stable bows and crossbows, actual axe upgrade
+New checks: captain page, slot 54 persisted, 27 legacy stacks retained
+New checks: general and captain succession, both flags and orders, empty squad fallback
+New checks: pickup whitelist, high quality first, food and wheat handoff, full pack, 192 items dropped
+New checks: full provision pack, preserved last saddle, no drop pickup loop
+New checks: eight soldiers, concentric rings at 3 and 6 blocks, bearing 137
+New checks: general at center, two captains at 2, cavalry 4, archers 6, infantry 8
+Commission, command hierarchy, guard, both bases and six mixed formations passed
+Wheat, saddle, daily report, four recipes, depot transfer, swap and roundtrip passed
+Reinforcements, priority, payment and guard offline checks passed
+Shield raised east, blocked, struck back, raised after kill and toggled off
+New checks: arrow excludes friends only, foreign soldier and husk remain hittable
+Bow passed two friendly soldiers and mounted horse
+Crossbow passed two friendly soldiers and mounted horse
+Two horses caught up after squad dismount, captain without wheat and soldier consumed one
+March positions (11.870615981519222, 0.0, -1.9751839693635702) bow (8.046997563913465, 0.0, -1.9997427705675364) horse (6.293504575267434, 0.0, -1.4665190409868956) goal (6.0, 0.0, -2.0)
+Ring actual radii 6.148737907409668 3.871903419494629 1.5350805521011353
+New checks: live mixed ring and scheduled equipment pickup
+[11:27:53] [Server thread/INFO] [minecraft/GameTestServer]: ========= 2 GAME TESTS COMPLETE IN 2.974 s ======================
+[11:27:53] [Server thread/INFO] [minecraft/GameTestServer]: All 2 required tests passed :)
+BUILD SUCCESSFUL in 16s
