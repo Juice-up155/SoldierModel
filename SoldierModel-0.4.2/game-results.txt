@@ -1,3 +1,38 @@
+Original 0.4.2, before changes
+Command baseline: inherited patrol -> HOLD atBase=true captainDistance=3.1622777 accepted=true captainBase=null
+Command baseline: inherited patrol -> PATROL atBase=true captainDistance=3.1622777 accepted=false captainBase=null
+Command baseline: inherited patrol -> FOLLOW atBase=true captainDistance=3.1622777 accepted=true captainBase=null
+Command baseline: inherited patrol -> ATTACK atBase=true captainDistance=3.1622777 accepted=true captainBase=null
+Command baseline: inherited patrol -> RETURN atBase=true captainDistance=3.1622777 accepted=false captainBase=null
+Command baseline: inherited patrol -> DIRECT atBase=true captainDistance=3.1622777 accepted=true captainBase=null
+Command baseline: inherited patrol -> POINT atBase=true captainDistance=3.1622777 accepted=true captainBase=null
+Command baseline: inherited patrol -> ADVANCE atBase=true captainDistance=3.1622777 accepted=true captainBase=null
+Command baseline: inherited patrol -> CHARGE atBase=true captainDistance=3.1622777 accepted=true captainBase=null
+Command baseline: inherited patrol -> DEFEND atBase=true captainDistance=3.1622777 accepted=true captainBase=null
+Command baseline: inherited patrol -> RALLY atBase=true captainDistance=3.1622777 accepted=true captainBase=null
+Command baseline: inherited patrol -> STATION atBase=true captainDistance=3.1622777 accepted=false captainBase=null
+Command checks: 36 captain menu takeovers from 12 general orders, distant general and second squad
+Command checks: restored roster takeover from inherited station
+Command range: distance=48.0 order=FOLLOW accepted=true actual=FOLLOW
+Command range: distance=48.0 order=HOLD accepted=true actual=HOLD
+Command range: distance=48.0 order=ATTACK accepted=true actual=ATTACK
+Command range: distance=48.1 order=FOLLOW accepted=false actual=STATION
+Command range: distance=48.1 order=HOLD accepted=false actual=STATION
+Command range: distance=48.1 order=ATTACK accepted=false actual=STATION
+Command range: distance=72.0 order=FOLLOW accepted=false actual=STATION
+Command range: distance=72.0 order=HOLD accepted=false actual=STATION
+Command range: distance=72.0 order=ATTACK accepted=false actual=STATION
+Command range: distance=96.0 order=FOLLOW accepted=false actual=STATION
+Command range: distance=96.0 order=HOLD accepted=false actual=STATION
+Command range: distance=96.0 order=ATTACK accepted=false actual=STATION
+Command range: distance=96.1 order=FOLLOW accepted=false actual=STATION
+Command range: distance=96.1 order=HOLD accepted=false actual=STATION
+Command range: distance=96.1 order=ATTACK accepted=false actual=STATION
+
+Reproduced before the restore fix
+Command restore: after marker removal general=HOLD history=STATION base=null restored=false detached=true eligible=2
+
+Updated 0.4.2, final game test
 Five guard and five captain limits, death cleanup and offline guards passed
 Roster checks passed
 Creeper addition blocked, disk load allowed
@@ -5,19 +40,40 @@ Local schema 1 migrated. Members 0
 Populated 0.2.1 migrated
 Individual orders, restore, adviser controls and save checks passed
 Rations checks passed: teams 7+7 and 10, mixed food 17+16, full bag conservation
-Formation LINE squared error 0.016508679200117633
-Formation COLUMN squared error 0.005069779156496264
-Formation BOX squared error 0.005607309395863056
-Formation WEDGE squared error 0.004876010817377031
-Formation LOOSE squared error 0.06826486160517145
-Formation RING squared error 0.008513356152373381
-Ride maximum 12.66786626726389 returned true health 5.299998 horse (0.5164023656398058, 0.0, 0.4726410238072276)
+Formation LINE squared error 0.01650867999963436
+Formation COLUMN squared error 0.005069779302137924
+Formation BOX squared error 0.005607307645656765
+Formation WEDGE squared error 0.0048760096018791565
+Formation LOOSE squared error 0.06826486996510912
+Formation RING squared error 0.008513353853365505
+Ride maximum 12.667866261908785 returned true health 5.299998 horse (0.5164023579563946, 0.0, 0.47264103032648563)
 Recruit, repeat and remount checks passed
-Volley counts {18=3, 27=3} health 0.31999922 0.0
+Volley counts {18=3, 27=3} health 0.3199997 0.31999922
 Empty sector volley counts {18=3, 27=3}
 Six round volley counts {18=6, 27=6}
 Nine round volley counts {18=9, 27=9}
 Independent archer held, adviser stayed at guard point then followed
+Command checks: 36 captain menu takeovers from 12 general orders, distant general and second squad
+Command checks: restored roster takeover from inherited station
+Command range: distance=10.0 order=FOLLOW accepted=true actual=FOLLOW
+Command range: distance=10.0 order=HOLD accepted=true actual=HOLD
+Command range: distance=10.0 order=ATTACK accepted=true actual=ATTACK
+Command range: distance=48.0 order=FOLLOW accepted=true actual=FOLLOW
+Command range: distance=48.0 order=HOLD accepted=true actual=HOLD
+Command range: distance=48.0 order=ATTACK accepted=true actual=ATTACK
+Command range: distance=48.1 order=FOLLOW accepted=true actual=FOLLOW
+Command range: distance=48.1 order=HOLD accepted=true actual=HOLD
+Command range: distance=48.1 order=ATTACK accepted=true actual=ATTACK
+Command range: distance=72.0 order=FOLLOW accepted=true actual=FOLLOW
+Command range: distance=72.0 order=HOLD accepted=true actual=HOLD
+Command range: distance=72.0 order=ATTACK accepted=true actual=ATTACK
+Command range: distance=96.0 order=FOLLOW accepted=true actual=FOLLOW
+Command range: distance=96.0 order=HOLD accepted=true actual=HOLD
+Command range: distance=96.0 order=ATTACK accepted=true actual=ATTACK
+Command range: distance=96.1 order=FOLLOW accepted=false actual=STATION
+Command range: distance=96.1 order=HOLD accepted=false actual=STATION
+Command range: distance=96.1 order=ATTACK accepted=false actual=STATION
+Command checks: 96 horizontal boundary, squad-wide fallback, inherited patrol, missing/foreign targets, absent general
 New checks: all 49 melee comparisons, stable bows and crossbows, actual axe upgrade
 New checks: captain page, slot 54 persisted, 27 legacy stacks retained
 New checks: general and captain succession, both flags and orders, empty squad fallback
@@ -27,22 +83,28 @@ New checks: 17 emeralds straight to captain, partial 3 + 6 transfer, no duplicat
 New checks: squad axe, helmet and shield swap, full pack, wear retained, equal tiers and other squad protected
 New checks: horse armor upgrade and recovery after dismount
 New checks: eight soldiers, concentric rings at 3 and 6 blocks, bearing 137
+Patch checks: daily balance runs once per day, new coins shared, captain reserve retained
 0.4.2 checks: hierarchy, daily balancing, detached and restored exchange, captain, shield facing
 0.4.2 checks: three same-tick arrow hits dealt six damage
 New checks: general at center, two captains at 2, cavalry 4, archers 6, infantry 8
 Commission, command hierarchy, guard, both bases and six mixed formations passed
 0.4.2 checks: all storage modes, pending selection, soldier deposit
 Wheat, saddle, daily report, four recipes, depot transfer, swap and roundtrip passed
+Command restore: after marker removal general=HOLD history=STATION base=null restored=true detached=false eligible=3
 0.4.2 checks: general recruitment with one block, largest shortage first
+Patch checks: recruits=3 first=5 second=5
+Patch checks: multiple recruits balanced, detached squad skipped, unused block retained
 Reinforcements, priority, payment and guard offline checks passed
 Shield raised east, blocked, struck back, raised after kill and toggled off
 New checks: arrow excludes friends only, foreign soldier and husk remain hittable
 Bow passed two friendly soldiers and mounted horse
 Crossbow passed two friendly soldiers and mounted horse
 Two horses caught up after squad dismount, captain without wheat and soldier consumed one
-March positions (11.870615981519222, 0.0, -1.9751839730888605) bow (8.052303429692984, 0.0, -1.9997102804481983) horse (6.293637476861477, 0.0, -1.4665513271465898) goal (6.0, 0.0, -2.0)
-Ring actual radii 6.148631572723389 3.8744277954101562 1.534940481185913
+March positions (11.870615975465626, 0.0, -1.9751839693635702) bow (8.050029086414725, 0.0, -1.9997225385159254) horse (6.293626776430756, 0.0, -1.466545820236206) goal (6.0, 0.0, -2.0)
+Ring actual radii 6.1488356590271 3.873464822769165 1.535304069519043
 New checks: live mixed ring and scheduled equipment pickup
 New checks: live server ticks, 12 emeralds to captain and archer spare axe to infantry
-[16:08:03] [Server thread/INFO] [minecraft/GameTestServer]: All 2 required tests passed :)
-BUILD SUCCESSFUL in 16s
+Command checks: active AI, captain followed at 9 blocks, held position and attacked after two restores
+Patch checks: three parallel arrow entities hit one cow, total damage 6.0
+[16:34:17] [Server thread/INFO] [minecraft/GameTestServer]: All 2 required tests passed :)
+BUILD SUCCESSFUL in 30s
